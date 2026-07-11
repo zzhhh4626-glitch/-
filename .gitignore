@@ -1,0 +1,6 @@
+﻿# dependencies / local
+node_modules/
+ref-view.jpg
+*.log
+.DS_Store
+Thumbs.db
